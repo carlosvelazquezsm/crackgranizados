@@ -2,7 +2,7 @@
 <html lang="es">
 <head>
   <meta charset="utf-8">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self'; frame-src https://www.instagram.com https://maps.google.com https://www.google.com; base-uri 'none'; form-action 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://www.googletagmanager.com; connect-src https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://*.google-analytics.com https://*.googletagmanager.com; frame-src https://www.instagram.com https://maps.google.com https://www.google.com; base-uri 'none'; form-action 'none'">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Crack Granizados | Granizados en Bucaramanga</title>
@@ -117,7 +117,7 @@
     <p class="campeones"><span aria-hidden="true">🏆</span> Campeones del Granimaster 2026</p>
     <p class="horario"><span aria-hidden="true">🕗</span> Lunes a domingo, 5&nbsp;p.&nbsp;m. a 12&nbsp;a.&nbsp;m.</p>
     <div class="acciones">
-      <a class="boton principal" href="https://api.whatsapp.com/send?phone=573503061867&amp;text=%C2%A1Hola%2C%20Crack%20Granizados!%20%F0%9F%8D%A7%20Vi%20su%20p%C3%A1gina%20web%20y%20quiero%20m%C3%A1s%20informaci%C3%B3n." target="_blank" rel="noopener">Escríbenos por WhatsApp</a>
+      <a class="boton principal" data-evento="clic_whatsapp" href="https://api.whatsapp.com/send?phone=573503061867&amp;text=%C2%A1Hola%2C%20Crack%20Granizados!%20%F0%9F%8D%A7%20Vi%20su%20p%C3%A1gina%20web%20y%20quiero%20m%C3%A1s%20informaci%C3%B3n." target="_blank" rel="noopener">Escríbenos por WhatsApp</a>
       <a class="boton" href="#llegar">Cómo llegar</a>
     </div>
   </header>
@@ -132,24 +132,24 @@
           <p>Calle 14 #31-24, San Alonso, Bucaramanga</p>
           <iframe sandbox="allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox" referrerpolicy="strict-origin-when-cross-origin" class="mapa" title="Mapa de la sede San Alonso" loading="lazy"
             src="https://maps.google.com/maps?q=7.1343208,-73.1169503&amp;z=17&amp;hl=es&amp;output=embed"></iframe>
-          <a class="boton" aria-label="Cómo llegar a la sede San Alonso" href="https://maps.app.goo.gl/nJ6X28XBXnj6TwVV8" target="_blank" rel="noopener">Cómo llegar</a>
+          <a class="boton" data-evento="como_llegar_san_alonso" aria-label="Cómo llegar a la sede San Alonso" href="https://maps.app.goo.gl/nJ6X28XBXnj6TwVV8" target="_blank" rel="noopener">Cómo llegar</a>
         </article>
         <article>
           <h3>Sede Cabecera</h3>
           <p>Carrera 34 #51-76, Cabecera, Bucaramanga</p>
           <iframe sandbox="allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox" referrerpolicy="strict-origin-when-cross-origin" class="mapa" title="Mapa de la sede cabecera" loading="lazy"
             src="https://maps.google.com/maps?q=7.113932,-73.110028&amp;z=17&amp;hl=es&amp;output=embed"></iframe>
-          <a class="boton" aria-label="Cómo llegar a la sede Cabecera" href="https://maps.app.goo.gl/A3PSyqaw4869Mye87" target="_blank" rel="noopener">Cómo llegar</a>
+          <a class="boton" data-evento="como_llegar_cabecera" aria-label="Cómo llegar a la sede Cabecera" href="https://maps.app.goo.gl/A3PSyqaw4869Mye87" target="_blank" rel="noopener">Cómo llegar</a>
         </article>
       </div>
-      <a class="boton principal contacto" href="https://api.whatsapp.com/send?phone=573503061867&amp;text=%C2%A1Hola%2C%20Crack%20Granizados!%20%F0%9F%8D%A7%20Vi%20su%20p%C3%A1gina%20web%20y%20quiero%20m%C3%A1s%20informaci%C3%B3n." target="_blank" rel="noopener">Escríbenos por WhatsApp</a>
+      <a class="boton principal contacto" data-evento="clic_whatsapp" href="https://api.whatsapp.com/send?phone=573503061867&amp;text=%C2%A1Hola%2C%20Crack%20Granizados!%20%F0%9F%8D%A7%20Vi%20su%20p%C3%A1gina%20web%20y%20quiero%20m%C3%A1s%20informaci%C3%B3n." target="_blank" rel="noopener">Escríbenos por WhatsApp</a>
     </section>
 
     <section id="fotos">
       <h2>En Instagram</h2>
       <iframe sandbox="allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox" referrerpolicy="strict-origin-when-cross-origin" class="instagram" title="Publicaciones de Crack Granizados en Instagram" loading="lazy"
         src="https://www.instagram.com/crack.granizados/embed"></iframe>
-      <a class="boton" href="https://www.instagram.com/crack.granizados/" target="_blank" rel="noopener">Seguir en Instagram</a>
+      <a class="boton" data-evento="clic_instagram" href="https://www.instagram.com/crack.granizados/" target="_blank" rel="noopener">Seguir en Instagram</a>
     </section>
   </main>
 
@@ -157,9 +157,19 @@
     <nav aria-label="Redes sociales">
       <a href="https://www.instagram.com/crack.granizados/" target="_blank" rel="noopener">Instagram</a>
       <a href="https://www.facebook.com/1391432627378356" target="_blank" rel="noopener">Facebook</a>
-      <a href="https://wa.me/573503061867" target="_blank" rel="noopener">WhatsApp</a>
+      <a data-evento="clic_whatsapp" href="https://wa.me/573503061867" target="_blank" rel="noopener">WhatsApp</a>
     </nav>
-    <p>Crack Granizados</p>
+    <p>Crack Granizados · <a href="privacidad.html">Privacidad</a> · <button type="button" class="preferencias" id="preferencias">Preferencias de cookies</button></p>
   </footer>
+
+  <div class="aviso" id="aviso" role="region" aria-label="Aviso de cookies" hidden>
+    <p>Usamos cookies de Google Analytics para saber cómo se usa la página. <a href="privacidad.html">Más información</a></p>
+    <div class="acciones">
+      <button type="button" class="boton" id="aceptar">Aceptar</button>
+      <button type="button" class="boton" id="rechazar">Rechazar</button>
+    </div>
+  </div>
+
+  <script src="analytics.js"></script>
 </body>
 </html>

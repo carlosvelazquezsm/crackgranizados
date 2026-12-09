@@ -113,3 +113,22 @@ h3 { font-size: 1.2rem; margin-bottom: .25rem; }
 .sedes p { margin-bottom: 1rem; }
 
 .contacto { margin-top: 2.5rem; }
+
+.aviso {
+  position: fixed;
+  inset: auto .75rem .75rem;
+  max-width: 34rem;
+  margin: 0 auto;
+  padding: 1rem;
+  border: 1px solid #333;
+  border-radius: 1rem;
+  background: #111;
+  font-size: .9rem;
+  z-index: 10;
+}
+.aviso p { margin-bottom: .75rem; }
+.aviso a, .legal a:not(.boton) { color: var(--turquesa); }
+.aviso .acciones .boton { font: 700 .95rem Montserrat, system-ui, sans-serif; padding: .6rem 1.4rem; cursor: pointer; }
+.legal h1 { font-size: 1.8rem; margin-bottom: 1rem; }
+.legal h2 { font-size: 2rem; }
+footer .preferencias { background: none; border: 0; color: inherit; font: inherit; text-decoration: underline; cursor: pointer; }
