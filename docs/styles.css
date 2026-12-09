@@ -1,0 +1,115 @@
+:root {
+  --negro: #040404;
+  --blanco: #fff;
+  --gris: #c9c9cf;
+  /* Principal (logo nuevo) */
+  --magenta: #cb65d5;
+  --azul: #04b4d4;
+  --turquesa: #13dccc;
+  /* Alternativos */
+  --verde: #01cd84;
+  --rojo: #fd3854;
+  --naranja: #ff6a2f;
+  --degradado: linear-gradient(90deg, var(--magenta), var(--azul), var(--turquesa));
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+
+body {
+  background: var(--negro);
+  color: var(--blanco);
+  font: 300 1.05rem/1.6 Montserrat, system-ui, sans-serif;
+  text-align: center;
+}
+
+.hero {
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  padding: 1.5rem 1rem;
+}
+
+.logo { display: block; width: auto; height: auto; max-width: min(340px, 75vw); max-height: 40svh; }
+
+.campeones, h2 { text-wrap: balance; }
+.campeones, h2 { font-family: "Covered By Your Grace", cursive; font-weight: 400; }
+.campeones { font-size: clamp(1.7rem, 6vw, 2.4rem); line-height: 1.2; }
+.horario { color: var(--gris); }
+
+.acciones { display: flex; flex-wrap: wrap; justify-content: center; gap: 1rem; }
+
+.boton {
+  display: inline-block;
+  padding: .8rem 1.6rem;
+  border: 2px solid transparent;
+  border-radius: 999px;
+  background: linear-gradient(var(--negro), var(--negro)) padding-box,
+              var(--degradado) border-box;
+  color: var(--blanco);
+  font-weight: 700;
+  text-decoration: none;
+  transition: transform .2s;
+}
+.boton.principal { background: var(--degradado) border-box; color: var(--negro); }
+.boton:hover { transform: translateY(-2px); }
+
+a:focus-visible { outline: 2px solid var(--blanco); outline-offset: 3px; }
+
+section { max-width: 46rem; margin: 0 auto; padding: 4rem 1rem; }
+
+h2 {
+  font-size: clamp(2.4rem, 8vw, 3.4rem);
+  background: var(--degradado);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  margin-bottom: 1rem;
+}
+
+section p { color: var(--gris); margin-bottom: 2rem; }
+
+.mapa {
+  display: block;
+  width: 100%;
+  height: 22rem;
+  border: 0;
+  border-radius: 1rem;
+  margin-bottom: 2rem;
+}
+
+footer { padding: 3rem 1rem; border-top: 1px solid #222; }
+footer nav a { padding: .6rem .25rem; }
+footer nav { display: flex; justify-content: center; gap: 2rem; margin-bottom: 1rem; }
+footer a { color: var(--blanco); text-decoration: none; }
+footer a:hover { color: var(--turquesa); }
+footer p { color: #777; font-size: .85rem; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .boton { transition: none; }
+}
+
+.instagram {
+  display: block;
+  width: 100%;
+  max-width: 540px;
+  height: calc(min(100vw - 2rem, 540px) * .667 + 150px);
+  margin: 0 auto 2rem;
+  border: 0;
+  border-radius: 1rem;
+  background: #fff;
+}
+
+.sedes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(18rem, 100%), 1fr));
+  gap: 3rem 2rem;
+}
+h3 { font-size: 1.2rem; margin-bottom: .25rem; }
+.sedes p { margin-bottom: 1rem; }
+
+.contacto { margin-top: 2.5rem; }
